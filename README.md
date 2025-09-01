@@ -6,7 +6,7 @@ A modern, responsive personal portfolio website showcasing my skills, projects, 
 
 ## 🚀 Live Demo
 
-[View Live Portfolio](https://your-portfolio-url.com) *(Add your deployed URL here)*
+[View Live Portfolio](https://jayanthgowda048.github.io/portfolio)
 
 ## 📸 Screenshots
 
